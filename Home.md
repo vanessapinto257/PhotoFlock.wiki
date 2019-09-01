@@ -2,7 +2,7 @@ Welcome to the PhotoFlock wiki!
 
 The main purpose of this project is to provide a unified platform for photographers to showcase their
 work and also for people to connect with them. PhotoFlock will be a digital portfolio website for
-photographers all over the world, from naïve to professionals. With its intuitive design, customized for
+photographers all over the world, from amateurs to professionals. With its intuitive design, customized for
 each photographer, the website will be an utter joy for the visitors, providing them with an enhanced
 experience of the photographer’s work.
 
